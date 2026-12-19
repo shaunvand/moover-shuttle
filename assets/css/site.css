@@ -77,7 +77,7 @@ h1{font-size:clamp(3.3rem,15vw,6rem);line-height:.95;letter-spacing:-.02em}
 .moo.is-moo{animation:moo .9s}
 @keyframes moo{20%{transform:scale(1.25) rotate(-8deg)}40%{transform:scale(1.15) rotate(8deg)}70%{transform:scale(1.22) rotate(-5deg)}}
 @media(max-width:899px){
-  .s1{width:44vw;right:-20vw;top:auto;bottom:58vw}.s2,.s3,.s5{display:none}.s4{width:30vw;left:-19vw;bottom:44vw}
+  .s1{width:44vw;right:-20vw;top:auto;bottom:49vw}.s2,.s3,.s5{display:none}.s4{width:30vw;left:-19vw;bottom:44vw}
   .moo{top:auto;right:auto;left:calc(50% - 36px);bottom:calc(67vw + 4px);width:72px;height:72px}.moo svg{width:84px;height:84px}
 }
 @media(min-width:900px){
@@ -90,6 +90,8 @@ h1{font-size:clamp(3.3rem,15vw,6rem);line-height:.95;letter-spacing:-.02em}
 
 @media(min-width:900px) and (max-height:780px),(min-width:600px) and (max-width:1300px){.s4{display:none}}
 @media(min-width:900px) and (max-width:1300px){.hero__sub{max-width:32vw}}
+
+@media(min-width:900px) and (max-width:999px){.moo{left:auto;right:4vw;top:96px;bottom:auto}}
 
 /* trips */
 .trips{background:var(--milk);padding-top:clamp(4.5rem,10vw,8rem)}
